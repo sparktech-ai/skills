@@ -1,0 +1,7 @@
+{
+  "name": "product-builder",
+  "description": "Product builder workflow: research, PRD, tech stack, architecture, UI specs",
+  "version": "0.1.0",
+  "author": "Brooks",
+  "logo": "assets/logo.svg"
+}
