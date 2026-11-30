@@ -6,8 +6,21 @@
   "plugins": [
     {
       "name": "product-builder",
-      "description": "Product builder workflow: research, PRD, tech stack, architecture, UI specs",
+      "description": "Product builder workflow skills for market research, competitor analysis, PRD, user flow, tech stack, system architecture, UI specs, and Stitch AI prompts.",
       "version": "0.1.0",
+      "keywords": [
+        "product-management",
+        "market-research",
+        "competitor-analysis",
+        "prd",
+        "user-flow",
+        "tech-stack",
+        "architecture",
+        "ui-spec",
+        "stitch",
+        "skills",
+        "workflow"
+      ],
       "source": "./",
       "strict": false,
       "skills": [

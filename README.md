@@ -1,6 +1,6 @@
 # Sparking AI Skills
 
-Claude Code skills for product builders.
+Skills for product builders, compatible with Claude Code, Antigravity, and Codex.
 
 ## Skills
 
@@ -23,9 +23,27 @@ Claude Code skills for product builders.
 
 ## Installation
 
+### Claude Code
+
 ```bash
 /plugin marketplace add sparktech-ai/skills
 /plugin install product-builder@sparktech-ai
 ```
 
 Then restart Claude Code to activate the skills.
+
+### Antigravity
+
+```bash
+agy plugin install https://github.com/sparktech-ai/skills
+```
+
+### Codex
+
+Install skills using Codex's built-in `$skill-installer`:
+
+```text
+$skill-installer install https://github.com/sparktech-ai/skills/tree/main/skills
+```
+
+Then restart Codex to activate the skills.

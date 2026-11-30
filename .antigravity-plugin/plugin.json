@@ -1,7 +1,26 @@
 {
   "name": "product-builder",
-  "description": "Product builder workflow: research, PRD, tech stack, architecture, UI specs",
+  "displayName": "Product Builder",
+  "description": "Product builder workflow skills for market research, competitor analysis, PRD, user flow, tech stack, system architecture, UI specs, and Stitch AI prompts.",
   "version": "0.1.0",
   "author": "Brooks",
-  "logo": "assets/logo.svg"
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "product-management",
+    "market-research",
+    "competitor-analysis",
+    "prd",
+    "user-flow",
+    "tech-stack",
+    "architecture",
+    "ui-spec",
+    "stitch",
+    "skills",
+    "workflow"
+  ],
+  "suggestedPrompts": [
+    "Do market research and validate my product idea",
+    "Write a PRD with user flows for my product",
+    "Design the tech stack, system architecture, and UI specs"
+  ]
 }

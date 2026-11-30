@@ -1,0 +1,22 @@
+{
+  "name": "product-builder",
+  "description": "Product builder workflow skills for market research, competitor analysis, PRD, user flow, tech stack, system architecture, and UI specs.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Brooks"
+  },
+  "keywords": [
+    "product-management",
+    "market-research",
+    "competitor-analysis",
+    "prd",
+    "user-flow",
+    "tech-stack",
+    "architecture",
+    "ui-spec",
+    "stitch",
+    "skills",
+    "workflow"
+  ],
+  "skills": "./skills"
+}
